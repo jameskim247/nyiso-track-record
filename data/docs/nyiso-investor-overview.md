@@ -1,13 +1,13 @@
 # CurrentIQ | NYISO Virtual Trading
 
-Jan 1, 2023 to Dec 16, 2026 · 1,446 daily observations  
+Jan 1, 2023 to Dec 17, 2026 · 1,447 daily observations  
 Simulated P&L in USD after modeled costs.
 
 [Investor brief (PDF)](currentiq-nyiso-investor-brief.pdf) · [Repository](../../README.md)
 
 | Cumulative P&L | Annualized Sharpe | Maximum drawdown | Worst day |
 |---:|---:|---:|---:|
-| **$3,435,083** | **2.961** | **-$152,008** | **-$82,664** |
+| **$3,457,986** | **2.978** | **-$152,008** | **-$82,664** |
 
 ![Cumulative P&L and drawdown](assets/performance.svg)
 
@@ -18,7 +18,7 @@ Simulated P&L in USD after modeled costs.
 | 2023 | $426,902 | -$150,484 | -$45,898 |
 | 2024 | $1,180,388 | -$58,624 | -$20,851 |
 | 2025 | $764,152 | -$135,400 | -$82,664 |
-| 2026 | $1,063,642 | -$125,260 | -$55,442 |
+| 2026 | $1,086,544 | -$125,260 | -$55,442 |
 
 ## Coverage
 
