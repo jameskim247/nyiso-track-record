@@ -1,6 +1,6 @@
 # CurrentIQ | NYISO Virtual Trading
 
-Jan 1, 2023 to Dec 24, 2026 · 1,454 daily observations
+Jan 1, 2023 to Dec 25, 2026 · 1,455 daily observations
 
 Simulated P&L in USD.
 
@@ -8,7 +8,7 @@ Simulated P&L in USD.
 
 | Cumulative P&L | Annualized Sharpe | Maximum drawdown | Worst day |
 |---:|---:|---:|---:|
-| **$6,171,687** | **2.919** | **-$282,792** | **-$142,601** |
+| **$6,171,687** | **2.918** | **-$282,792** | **-$142,601** |
 
 ![Cumulative P&L and drawdown](data/docs/assets/performance.svg)
 
@@ -19,7 +19,7 @@ Simulated P&L in USD.
 | 2023 | $816,334.22 | 1.674 | -$265,907 | -$77,585 | $2,726,647.58 | 33.60% |
 | 2024 | $2,057,703.46 | 4.646 | -$111,686 | -$35,395 | $2,157,539.64 | 100.10% |
 | 2025 | $1,367,464.78 | 2.374 | -$262,241 | -$142,601 | $1,120,900.54 | 127.71% |
-| 2026 YTD | $1,930,184.49 | 3.264 | -$251,097 | -$110,626 | $2,298,388.68 | 88.27% |
+| 2026 YTD | $1,930,184.49 | 3.259 | -$251,097 | -$110,626 | $2,298,388.68 | 88.28% |
 
 Capital includes operating cash and a risk reserve. ROC includes 4% annual interest on available cash.
 
