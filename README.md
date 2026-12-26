@@ -1,30 +1,47 @@
-# CurrentIQ | NYISO Virtual Trading
+# CurrentIQ · NYISO Virtual Trading
 
-Jan 1, 2023 to Dec 25, 2026 · 1,455 daily observations
+These strategies trade the difference between day-ahead and real-time prices across New York zones.
 
-Simulated P&L in USD.
+**Simulated results · January 1, 2023 – November 30, 2026 · 1,430 days**  
+After modeled price impact and settlement charges. The strategies were developed and ranked with knowledge of this history.
 
-[Investor brief (PDF)](data/docs/currentiq-nyiso-investor-brief.pdf) · [Investor overview](data/docs/nyiso-investor-overview.md)
+[One-page brief](investor-brief.pdf) · [Daily records and CSV guide](data/README.md) · [Methodology](methodology.md) · [All markets](https://github.com/jameskim247/currentiq-power-trading)
 
-| Cumulative P&L | Annualized Sharpe | Maximum drawdown | Worst day |
-|---:|---:|---:|---:|
-| **$6,171,687** | **2.918** | **-$282,792** | **-$142,601** |
+## Results
 
-![Cumulative P&L and drawdown](data/docs/assets/performance.svg)
+| Choice | P&L / year | Sharpe | ROC | Max drawdown | Worst day | Positive months |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| **[Short](data/strategies/short/daily.csv)** | $537K | 3.62 | 47.2% | -6.0% | -$53K | 40 / 47 |
+| **[Balanced](data/strategies/balanced/daily.csv)** | $747K | 2.73 | 56.9% | -11.9% | -$76K | 39 / 47 |
+| [Long + Short](data/portfolios/long-short/daily.csv) | $781K | 2.75 | 62.2% | -10.2% | -$49K | 39 / 47 |
+| [Balanced + Long](data/portfolios/balanced-long/daily.csv) | $963K | 2.22 | 62.5% | -17.5% | -$130K | 39 / 47 |
 
-## Annual results
+P&L, Sharpe and return on capital (ROC) are annualized. Drawdown is measured against modeled funding. The first two rows lead the full-period ranking.
 
-| Year | P&L | Sharpe | Max drawdown | Worst day | Required capital | ROC |
-|---|---:|---:|---:|---:|---:|---:|
-| 2023 | $816,334.22 | 1.674 | -$265,907 | -$77,585 | $2,726,647.58 | 33.60% |
-| 2024 | $2,057,703.46 | 4.646 | -$111,686 | -$35,395 | $2,157,539.64 | 100.10% |
-| 2025 | $1,367,464.78 | 2.374 | -$262,241 | -$142,601 | $1,120,900.54 | 127.71% |
-| 2026 YTD | $1,930,184.49 | 3.259 | -$251,097 | -$110,626 | $2,298,388.68 | 88.28% |
+![Cumulative simulated trading P&L and drawdown for Short and Balanced](assets/performance.png)
 
-Capital includes operating cash and a risk reserve. ROC includes 4% annual interest on available cash.
+## Trading P&L by year
 
-Sharpe uses daily P&L and sample volatility, annualized by √365. Annual drawdowns reset each January.
+| Choice | 2023 | 2024 | 2025 | 2026 to Nov 30 | Total |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| Short | $404,153 | $432,162 | $571,422 | $694,681 | $2,102,418 |
+| Balanced | $305,007 | $674,880 | $919,199 | $1,028,972 | $2,928,058 |
+| Long + Short | $455,432 | $590,444 | $926,968 | $1,088,785 | $3,061,630 |
+| Balanced + Long | $319,614 | $805,974 | $1,249,236 | $1,399,528 | $3,774,352 |
 
-## Data
+Dollar results cover only the dates shown. Individual years are not annualized. Zonal competition, participant charges and available credit can change the results.
 
-[Daily](data/core/daily.csv) · [Weekly](data/core/weekly.csv) · [Monthly](data/core/monthly.csv) · [Annual](data/core/summary.csv) · [Capital and ROC](data/core/capital.csv) · [Performance](data/core/performance.csv)
+## Daily P&L correlation
+
+| Strategy | Balanced | Short |
+| :--- | ---: | ---: |
+| Balanced | — | +0.64 |
+| Short | +0.64 | — |
+
+The portfolios model all component orders in the same auction. They are alternatives to the individual strategies and overlap with them. Low average correlation can coexist with large losses on the same day.
+
+## Hosting a strategy or portfolio
+
+[Contact James Kim, PhD](mailto:info@currentiq.app) to evaluate a complete strategy or portfolio at your desk’s proposed size. A smaller pilot requires its own execution and funding review.
+
+Historical simulations do not establish achievable fills or future returns. [CurrentIQ](https://currentiq.app/)
