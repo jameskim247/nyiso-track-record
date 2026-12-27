@@ -2,7 +2,7 @@
 
 [Results](README.md) · [Investor brief](investor-brief.pdf) · [CSV definitions](data/README.md)
 
-**Simulation · January 1, 2023 – December 25, 2026**. These results replace the previous reporting format. Changes to strategy selection, sizing, clearing and charges make earlier series unsuitable for splicing into this record.
+**Simulation · January 1, 2023 – December 26, 2026**. These results replace the previous reporting format. Changes to strategy selection, sizing, clearing and charges make earlier series unsuitable for splicing into this record.
 
 ## Market inputs and coverage
 
@@ -22,10 +22,10 @@ For the reference size, operating funding is the greater of a $1M planning floor
 
 | Choice | Operating | Reserve | Funding | Adverse P&L / year | Adverse Sharpe | Adverse ROC |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Short | $1,000,000 | $137,438 | $1,137,438 | $261,974 | 2.12 | 21.92% |
-| Balanced | $1,000,000 | $312,463 | $1,312,463 | $373,974 | 1.67 | 27.91% |
-| Long + Short | $1,000,000 | $255,859 | $1,255,859 | $324,959 | 1.39 | 21.85% |
-| Balanced + Long | $1,000,000 | $540,617 | $1,540,617 | $385,253 | 1.09 | 22.99% |
+| Short | $1,000,000 | $137,438 | $1,137,438 | $261,861 | 2.12 | 21.92% |
+| Balanced | $1,000,000 | $312,463 | $1,312,463 | $373,681 | 1.67 | 27.89% |
+| Long + Short | $1,000,000 | $255,859 | $1,255,859 | $324,630 | 1.39 | 21.82% |
+| Balanced + Long | $1,000,000 | $540,617 | $1,540,617 | $384,771 | 1.09 | 22.96% |
 
 Annualized trading ROC equals average daily trading P&L times 365 divided by modeled funding. Calendar returns use each period’s actual P&L over that same fixed denominator. Figures exclude interest, financing, business overhead, taxes, management fees and partner compensation. The adverse sensitivity uses a funding denominator at least as large as the reference case.
 
@@ -38,3 +38,8 @@ The strategies were developed with knowledge of 2023–2026. We evaluated three 
 At selection, each calendar segment had to be profitable, as did the full record without its five largest daily gains. Maximum drawdown and worst daily loss could not exceed 20% and 10% of modeled funding. We also checked submission counts and required an adverse Sharpe of at least 1.0 and adverse trading ROC of at least 15%. The adverse scenario models reduced market depth and weaker trading results. It is a sensitivity test, not a loss bound.
 
 The original choices were ordered by the geometric mean of ordinary and adverse Sharpe and trading ROC. Sharpe equals mean daily trading P&L divided by its sample standard deviation times the square root of 365. It includes zero days and does not adjust for serial correlation. Maximum drawdown is the largest decline in cumulative P&L from the preceding high, including a zero opening balance. Correlations use daily P&L on matching dates.
+
+## Recent results
+
+Orders for 2026-12-26 were reconstructed after the cutoff. These dates do not establish on-time decisions.
+
