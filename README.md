@@ -18,6 +18,8 @@ After modeled price impact and settlement charges. The strategies were developed
 
 P&L, Sharpe and return on capital (ROC) are annualized. Drawdown is measured against modeled funding. The first two rows lead the full-period ranking.
 
+On [October 21, 2026](https://mis.nyiso.com/public/csv/zonalBidLoad/20261001zonalBidLoad_csv.zip), NYISO reported zero virtual load and supply in all 11 zones for all 24 hours, so the simulation recorded no awards and $0 P&L.
+
 ![Cumulative simulated trading P&L and drawdown for Short and Balanced](assets/performance.png)
 
 ## Trading P&L by year
