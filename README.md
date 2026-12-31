@@ -2,7 +2,7 @@
 
 These strategies trade the difference between day-ahead and real-time prices across New York zones.
 
-**Simulated results · January 1, 2023 – December 29, 2026 · 1,459 days**  
+**Simulated results · January 1, 2023 – December 30, 2026 · 1,460 days**  
 After modeled price impact and settlement charges. The strategies were developed and ranked with knowledge of this history.
 
 [One-page brief](investor-brief.pdf) · [Daily records and CSV guide](data/README.md) · [Methodology](methodology.md) · [All markets](https://github.com/jameskim247/currentiq-power-trading)
@@ -12,7 +12,7 @@ After modeled price impact and settlement charges. The strategies were developed
 | Choice | P&L / year | Sharpe | ROC | Max drawdown | Worst day | Positive months |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | **[Short](data/strategies/short/daily.csv)** | $530K | 3.61 | 46.6% | -6.0% | -$53K | 41 / 48 |
-| **[Balanced](data/strategies/balanced/daily.csv)** | $729K | 2.69 | 55.6% | -11.9% | -$76K | 39 / 48 |
+| **[Balanced](data/strategies/balanced/daily.csv)** | $729K | 2.69 | 55.5% | -11.9% | -$76K | 39 / 48 |
 | [Long + Short](data/portfolios/long-short/daily.csv) | $766K | 2.72 | 61.0% | -10.2% | -$49K | 40 / 48 |
 | [Balanced + Long](data/portfolios/balanced-long/daily.csv) | $937K | 2.18 | 60.8% | -17.5% | -$130K | 39 / 48 |
 
@@ -24,12 +24,12 @@ On [October 21, 2026](https://mis.nyiso.com/public/csv/zonalBidLoad/20261001zona
 
 ## Trading P&L by year
 
-| Choice | 2023 | 2024 | 2025 | 2026 to Dec 29 | Total |
+| Choice | 2023 | 2024 | 2025 | 2026 to Dec 30 | Total |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| Short | $404,153 | $432,162 | $571,422 | $710,579 | $2,118,316 |
-| Balanced | $305,007 | $674,880 | $919,199 | $1,016,186 | $2,915,272 |
-| Long + Short | $455,432 | $590,444 | $926,968 | $1,089,185 | $3,062,030 |
-| Balanced + Long | $319,614 | $805,974 | $1,249,236 | $1,370,339 | $3,745,164 |
+| Short | $404,153 | $432,162 | $571,422 | $710,891 | $2,118,628 |
+| Balanced | $305,007 | $674,880 | $919,199 | $1,017,038 | $2,916,125 |
+| Long + Short | $455,432 | $590,444 | $926,968 | $1,089,786 | $3,062,630 |
+| Balanced + Long | $319,614 | $805,974 | $1,249,236 | $1,371,439 | $3,746,263 |
 
 Dollar results cover only the dates shown. Individual years are not annualized.
 
